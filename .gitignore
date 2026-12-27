@@ -1,1 +1,7 @@
-.venv/\n__pycache__/\n.pytest_cache/\n*.py[cod]\ndata/*.csv\noutputs/*\n!outputs/.gitkeep\n
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.csv
+outputs/*
+!outputs/.gitkeep
