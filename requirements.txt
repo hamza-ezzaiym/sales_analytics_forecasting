@@ -1,1 +1,4 @@
-pandas>=2.1\nnumpy>=1.26\nmatplotlib>=3.8\nscikit-learn>=1.4\n
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
